@@ -1,5 +1,10 @@
 # PPDS Skills
 
+> [!WARNING]
+> **These skills are for PPDS 1.x. Don't use them with PPDS 2.0.** They name commands that 2.0 removed or renamed. This repository gets no more updates.
+>
+> [Use PPDS 2.0 with an AI agent](https://joshsmithxrm.github.io/ppds-docs/docs/getting-started/ai-agent-skills) says how an agent works without them and how to remove them.
+
 [![skill-evals](https://github.com/joshsmithxrm/ppds-skills/actions/workflows/evals.yml/badge.svg)](https://github.com/joshsmithxrm/ppds-skills/actions/workflows/evals.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Claude%20Code%20%7C%20Copilot%20CLI-8A2BE2)](https://agentskills.io)
